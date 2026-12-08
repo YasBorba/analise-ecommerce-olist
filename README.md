@@ -2,7 +2,7 @@
 
 Análise de ~100 mil pedidos reais da Olist (2016–2018) para entender o desempenho de entregas, a satisfação dos clientes e as vendas por categoria.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/analise-ecommerce-olist/blob/main/01_exploracao_olist.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YasBorba/analise-ecommerce-olist/blob/main/01_exploracao_olist.ipynb)
 
 ## ❓ Perguntas de negócio
 
